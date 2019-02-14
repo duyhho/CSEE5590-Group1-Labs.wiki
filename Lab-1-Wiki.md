@@ -79,6 +79,15 @@ CSS Code for Parallax effect
 HTML Code for Parallax effect
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/HTMLParallax.PNG)
+
+HTML Code for Navigation on Engineering and Specialized page
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Navigation.PNG)
+
+CSS Code for Navigation on Engineering and Specialized pade
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Navigation2.PNG)
+
 # References:
 
 [W3Schools](https://w3schools.com)
@@ -86,4 +95,10 @@ HTML Code for Parallax effect
 [Youtube](https://youtube.com)
 
 [UMKC Conservatory Website](http://conservatory.umkc.edu/content.cfm?cont=%22%27%22D%20%0A)
+
+[JSFiddle](https://jsfiddle.net)
+
+All descriptions can be found on various pages for degree programs on UMKC website
+
+[UMKC Website](https://www.umkc.edu)
 
