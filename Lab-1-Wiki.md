@@ -11,15 +11,22 @@
 ----------------------------------------------------------------------------------------
 # Objective:
 The purpose of this lab assignment is to create a Massive-Open-Online-Courses (MOOC) web application, named as “UM Online University”, which will allow the users to freely browse the website and look for their favorite courses from a variety of majors/fields offered by various departments of the UM Online University.
+
 Upon browsing, the users thereby can look at each course information and curriculum individually and essentially decide whether to purchase any of the online courses.
+
 Users will be able to login with their preferred username and password, view order history, and browse any course that they are interested in.
+
 # Approach:
+
 On the completion of this assignment, our team has written code in three languages: HTML, CSS, and JavaScript, all of which are processed and rendered on the client side. No storage is implemented.
+
 Some content (text only) are retrieved from UMKC’s original website for educational and demonstrative purposes. These materials are stated in the references section.
+
 # Demo Video:
 
 
 # Screenshots:
+
 Main Page Demo
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Capture0.PNG)
