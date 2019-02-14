@@ -38,6 +38,12 @@ Music Course Page
 Music Course Page 2
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Capture2.PNG)
 
+Engineering Page 1
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/EngineeringPage.PNG)
+
+Specialized Graduate Degrees
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/SpecializedPage.PNG)
+
 # Code Documentation:
 
 HTML Code for Dropdown Menus
@@ -62,6 +68,17 @@ Animation of Title Text
 Animation of Welcome Text
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Capture8.PNG)
 
+Javascript for Parallax effect
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/JavaScriptParallax.PNG)
+
+CSS Code for Parallax effect
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/CSSParallax.PNG)
+
+HTML Code for Parallax effect
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/HTMLParallax.PNG)
 # References:
 
 [W3Schools](https://w3schools.com)
