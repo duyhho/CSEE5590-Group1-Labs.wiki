@@ -98,7 +98,5 @@ CSS Code for Navigation on Engineering and Specialized pade
 
 [JSFiddle](https://jsfiddle.net)
 
-All descriptions can be found on various pages for degree programs on UMKC website
-
-[UMKC Website](https://www.umkc.edu)
+All descriptions can be found on various pages for degree programs on [UMKC Website](https://www.umkc.edu)
 
