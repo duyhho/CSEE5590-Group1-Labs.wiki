@@ -16,9 +16,9 @@ Building this game turned out to be a great use case for Angular and showed us h
 ## III. Approach
 Once we had the logic we needed for the game to work like the original, we had to figure out how it all went together - so we created a flow chart. Through the use of a flow chart, we were able to figure out what components we would need and what functionality they should be responsible for.  
 
-The first was the actual game board itself. For this, we decided to use a simple HTML table. With a table, we were able to create an interface that would represent the actual game board within the logic of the game dynamically. In the code, the board is represented as an array of arrays, with each position in the UI being bound to each position within the array. Each position had a type
+The first was the actual game board itself. For this, we decided to use a simple HTML table. With a table, we were able to create an interface that would represent the actual game board within the logic of the game dynamically. In the code, the board is represented as an array of arrays, with each position in the UI being bound to each position within the array.  
 
-we could dynamically create rows and columns bound to the 
+The snake's body is made up of an array of coordinates within the board. The fruit object also has corresponding coordinates. Each time the board updates, those coordinates are "drawn" onto the board, by selecting those positions within the board and changing their values to indicate that either a piece of the snake or a fruit is there. The UI board is then updated accordingly. 
 
 
 
