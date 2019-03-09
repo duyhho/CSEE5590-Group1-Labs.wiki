@@ -11,9 +11,12 @@
 ### Name: Evan Wike Class ID: 32
 ---------------------------------------------------------------------------------------
 ## Content Table:
-### [Google Knowledge Graph Application](#google-knowledge-graph)
+### [Google Knowledge Graph Application Wiki](#google-knowledge-graph)
 
-### [Snake Game](#snake-game-1)
+### [Snake Game Wiki](#snake-game-1)
+
+***
+
 ## Demo Video:
 
 ----------------------------------------------------------------------------------------
