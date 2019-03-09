@@ -14,7 +14,8 @@
 # CSS features
 We added some cool CSS features to our application. We created a slideshow in the background scrolling through multiple images. Below you can see snippets of the CSS code for that.
 
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/master/SlideshowCSS.PNG)
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/SlideshowCSS.PNG)
+
 
 We also created a parallax effect for scrolling, allowing us to keep all the search results behind the same background picture, below you will find the CSS code as well as more CSS for the slideshow.
 
