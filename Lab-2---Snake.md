@@ -18,7 +18,9 @@ Once we had the logic we needed for the game to work like the original, we had t
 
 The first was the actual game board itself. For this, we decided to use a simple HTML table. With a table, we were able to create an interface that would represent the actual game board within the logic of the game dynamically. In the code, the board is represented as an array of arrays, with each position in the UI being bound to each position within the array.  
 
-The snake's body is made up of an array of coordinates within the board. The fruit object also has corresponding coordinates. Each time the board updates, those coordinates are "drawn" onto the board, by selecting those positions within the board and changing their values to indicate that either a piece of the snake or a fruit is there. The UI board is then updated accordingly. 
+The snake's body is made up of an array of coordinates within the board. The fruit object also has corresponding coordinates. Each time the board updates, those coordinates are "drawn" onto the board, by selecting those positions within the board and changing their values to indicate that either a piece of the snake or a fruit is there. Before the board is actually changed, the new head position first needed to be validated. This was done by checking for collisions (making sure that the position isn't already occupied by another part of the snake or is out of bounds). If a collision is detected, the game is over, if not, the updated board is drawn.
+## IV. Workflow
+Since our group has 4 members, we decided to split the lab down the middle, with two of us working on each project. Within the Snake project, we decided that one of us would work on the UI while the other worked on the game logic. It ended up working out well, as we would comment our code and let each other know where we could hook into each other's code. We started by building a basic UI for testing and then developed the logic behind the game. Once we had a basic, working version, we started to add more features, testing after each. 
 
 
 
