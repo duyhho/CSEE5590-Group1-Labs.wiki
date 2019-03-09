@@ -116,4 +116,27 @@ We needed to implement the CSS into the application, so we used the homepage to 
 
 ## III. Approach:
 
+## IV. screenshots:
+
+Game menu screen
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/OpeningMenu.jpg)
+
+Game in normal mode
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/NormalMode.jpg)
+
+Game in obstacle mode
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/ObstacleMode.jpg)
+
+Game in wall mode
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/WallMode.jpg)
+
+Game losing screen
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/LosingScreen.jpg)
+
+
 
