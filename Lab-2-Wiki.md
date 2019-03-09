@@ -91,6 +91,16 @@ We needed to implement the CSS into the application, so we used the homepage to 
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/ParallaxHTML.PNG)
 
+## V. References:
+
+[W3Schools](https://w3schools.com)
+
+[Youtube Tutorials](https://youtube.com)
+
+[JSFiddle](https://jsfiddle.net)
+
+[Sample WebSpeech API Project](https://github.com/luixaviles/web-speech-angular)
+
 ----------------------------------------------------------------------------------------
 # Snake Game
 ## I. Introduction:
