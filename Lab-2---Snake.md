@@ -20,8 +20,8 @@ The first was the actual game board itself. For this, we decided to use a simple
 
 The snake's body is made up of an array of coordinates within the board. The fruit object also has corresponding coordinates. Each time the board updates, those coordinates are "drawn" onto the board, by selecting those positions within the board and changing their values to indicate that either a piece of the snake or a fruit is there. Before the board is actually changed, the new head position first needed to be validated. This was done by checking for collisions (making sure that the position isn't already occupied by another part of the snake or is out of bounds). If a collision is detected, the game is over, if not, the updated board is drawn.
 ## IV. Workflow
-Since our group has 4 members, we decided to split the lab down the middle, with two of us working on each project. Within the Snake project, we decided that one of us would work on the UI while the other worked on the game logic. It ended up working out well, as we would comment our code and let each other know where we could hook into each other's code. We started by building a basic UI for testing and then developed the logic behind the game. Once we had a basic, working version, we started to add more features, testing after each. 
+Since our group has 4 members, we decided to split the lab down the middle, with two of us working on each project. Within the Snake project, we decided that one of us would work on the UI while the other worked on the game logic. It ended up working out well, as we would comment our code and let each other know where we could hook into each other's code. We started by building a basic UI for testing and then developed the logic behind the game. Once we had a basic, working version, we started to add more features, testing after each. Once we were finished, we came back together and made tweaks on the project as a while until we were satisfied with it.
+## V. Evaluation and Discussion 
 
-
-
-
+## VI. Conclusion
+Overall, this lab was fun and informative. On top of going more in-depth with Angular, we were able to experience what developing an application as a team was like. That was probably the biggest takeaway from this lab. We had to start by dividing the projects amongst our group and then come to a consensus about how we wanted to approach it. We also had to use git collaboratively, which was a new experience for some of us.
