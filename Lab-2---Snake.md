@@ -14,7 +14,11 @@ The objective of this lab was to build a working version of the classic Snake ga
 
 Building this game turned out to be a great use case for Angular and showed us how much easier certain types of applications can be when developed on a powerful framework like Angular. For example, Snake requires input from the user, which then needs to be processed and sent back to the UI - Angular makes this process simple. The app also required seamless communication between the various components, another thing Angular excels at.  
 ## III. Approach
+Once we had the logic we needed for the game to work like the original, we had to figure out how it all went together - so we created a flow chart. Through the use of a flow chart, we were able to figure out what components we would need and what functionality they should be responsible for.  
 
+The first was the actual game board itself. For this, we decided to use a simple HTML table. With a table, we were able to create an interface that would represent the actual game board within the logic of the game dynamically. In the code, the board is represented as an array of arrays, with each position in the UI being bound to each position within the array. Each position had a type
+
+we could dynamically create rows and columns bound to the 
 
 
 
