@@ -110,6 +110,7 @@ We needed to implement the CSS into the application, so we used the homepage to 
 
 ----------------------------------------------------------------------------------------
 # Snake Game
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/OpeningMenu.jpg)
 ## I. Introduction:
 For this lab, we were tasked with building the classic Snake game with Angular. On top of the basic game, we needed to include various different game modes and score tracking.  
   
@@ -131,25 +132,16 @@ Since our group has 4 members, we decided to split the lab down the middle, with
 ## V. Conclusion
 Overall, this lab was fun and informative. On top of going more in-depth with Angular, we were able to experience what developing an application as a team was like. That was probably the biggest takeaway from this lab. We had to start by dividing the projects amongst our group and then come to a consensus about how we wanted to approach it. We also had to use git collaboratively, which was a new experience for some of us.
 ## IV. screenshots:
-
-Game menu screen
-
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/OpeningMenu.jpg)
-
 Game in normal mode
-
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/NormalMode.jpg)
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/NormalMode.jpg)  
 
 Game in obstacle mode
-
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/ObstacleMode.jpg)
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/ObstacleMode.jpg)  
 
 Game in wall mode
-
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/WallMode.jpg)
 
 Game losing screen
-
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/LosingScreen.jpg)
 
 
