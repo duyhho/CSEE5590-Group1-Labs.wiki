@@ -18,7 +18,7 @@ We added some cool CSS features to our application. We created a slideshow in th
 
 We also created a parallax effect for scrolling, allowing us to keep all the search results behind the same background picture, below you will find the CSS code as well as more CSS for the slideshow.
 
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab1/Documentation/Capture0.PNG)
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/SlideShow.PNG)
 
 We needed to implement the CSS into the application, so we used the homepage to get that done.
 
