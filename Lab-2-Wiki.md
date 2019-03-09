@@ -10,7 +10,7 @@
 
 ### Name: Evan Wike Class ID: 32
 ---------------------------------------------------------------------------------------
-## Content Table:
+## Projects:
 ### [Google Knowledge Graph Application Wiki](#google-knowledge-graph)
 
 ### [Snake Game Wiki](#snake-game-1)
