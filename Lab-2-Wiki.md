@@ -131,7 +131,7 @@ The snake's body is made up of an array of coordinates within the board. The fru
 Since our group has 4 members, we decided to split the lab down the middle, with two of us working on each project. Within the Snake project, we decided that one of us would work on the UI while the other worked on the game logic. It ended up working out well, as we would comment our code and let each other know where we could hook into each other's code. We started by building a basic UI for testing and then developed the logic behind the game. Once we had a basic, working version, we started to add more features, testing after each. Once we were finished, we came back together and made tweaks on the project as a while until we were satisfied with it.
 ## V. Conclusion
 Overall, this lab was fun and informative. On top of going more in-depth with Angular, we were able to experience what developing an application as a team was like. That was probably the biggest takeaway from this lab. We had to start by dividing the projects amongst our group and then come to a consensus about how we wanted to approach it. We also had to use git collaboratively, which was a new experience for some of us.
-## IV. screenshots:
+## VI. Screenshots:
 Game in normal mode
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/NormalMode.jpg)  
 
