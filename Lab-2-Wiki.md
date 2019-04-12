@@ -13,7 +13,7 @@
 ## Projects:
 ### [Google Knowledge Graph Application Wiki](#google-knowledge-graph)
 
-### [Snake Game Wiki](#snake-game-1)
+### [Snake Game Wiki](#snake-game)
 
 ***
 
