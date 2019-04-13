@@ -31,30 +31,107 @@
 ## I. Introduction:
 ## II. Objective:
 ## III. Approach:
-## IV. screenshots
+## IV. Screenshots
 
-app-routing.module.ts file that specifies the path to each component
-
-![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/Duy/Lab2/Documentation/Capture.JPG)
 
 ## V. References:
 
-[W3Schools](https://w3schools.com)
-
-[Youtube Tutorials](https://youtube.com)
-
-[JSFiddle](https://jsfiddle.net)
-
-[Sample WebSpeech API Project](https://github.com/luixaviles/web-speech-angular)
-
 ----------------------------------------------------------------------------------------
-# User Management Application (Android)
+# User Management Application (Mobile)
 ## I. Introduction:
+
+This is also a mobile user management application that replicates a university student account login application where students can sign up and sign in with their personal information. Moreover, they also have a choice of logging in with their current Google Login username. 
+
+Afterwards, users are capable of editing their personal information (such as name, age, university, major, phone number) that they first signed up with, or the information that is missing from the Google Profile.
 ## II. Objective:
+
+The purpose of this application is to build a basic user authentication system on Android. All authentication should be accurate and straightforward and there should be a mechanism for checking whether the credentials such as the username/email address/Google account are valid or not (validation process). 
+
+If conditions for a proper account registration are not satisfied, the validation process should affirmatively halt the signup process and thereby prevent the user from continuing with the inappropriate credentials.
+Furthermore, user’s entered information is expected to be stored properly in a database in order to be retrieved and displayed whenever the user logs in at another point in time. Along the same line, all the edits of the information should be updated accordingly and accurately reflected once the user is redirected to the main page.
+
+This application will contain two main features:
+* Sign Up/Authenticate a new account via an email address.
+* Sign Up/Authenticate an existing Google username.
+
 ## III. Approach:
-## IV. Workflow
-## V. Conclusion
+Both authentication mechanisms are implemented with Google Firebase authentication feature (Auth object) but with different options. The first feature needs activating the email/password feature of Firebase authentication while the latter needs the Google Social Login feature instead.
+
+The email/password feature contains the signup and signin methods that will help authenticate and register users conveniently.
+
+The Google Social Login will help expedite the sign up process because users are allowed to proceed with their existing/current Google account without having to go through the registration process again.
+All the user’s entered information (such as name, age, university, major, and phone number) is stored in the Firestore database, the latest version of Google Firebase’s real-time databases. Before Firestore, our other applications tended towards the initial version of the Firebase database, which was called Realtime database. However, Firestore is more intuitive, object-oriented, and performance-oriented. Getting familiar with Firestore will help in the long run.
+Records are stored in a document under the user account’s ID, which is uniquely created for every single user, regardless of which login mechanism (regular/social) is activated. 
+
+For example, when user bobsmith@yahoo.com signs up successfully, his account will be given an ID “_f12saZsow0_”, which will then be used as an entry to the database document. Each document will contain JSON-formatted list of objects such as name, age, university, major, and phone number. This mechanism of storing information under user’s ID instead of user’s username will make sure records are indeed unique and generally avoid  any faulty behaviors from the false-positive authentication situations.
+ 
 ## VI. Screenshots:
 
+Separate Activity for Google Login (a separate pop-up screen with the default google login screen will ask user to sign in with the current credentials)
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture0.JPG)
+
+Main function that’s in charge of signing the user in with Google login. If the authentication is successful, a callback function is then executed -> updateDB(user) where the user is the returned user object.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture1.JPG)
+
+updateDB function that either updates current user information to the document in Firestore, or create a new document in the Firestore if the user just signs in for the first time
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture2.JPG)
+
+Profile image and User profile display
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture3.JPG)
+
+LogOut() that is used in both authentication cases
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture4.JPG)
+
+getUserInfo() function will take care of retrieving user object from the Firestore database. If successfully, it will pass the returned object to another function for display and presentation
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture5.JPG)
+
+Main function that displays the forwarded user object onto a list view on the front end.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture6.JPG)
+
+Profile image. If an image is selected from the phone, this will save the URI and upload it to Firebase Storage.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture7.JPG)
+
+This will process the image, upload it to Firebase storage, and display it in the user’s main page.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture8.JPG)
+
+This function verifies user’s credentials
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture9.JPG)
+
+This function listens to any state change (not signed in vs signed in) and redirects accordingly.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture10.JPG)
+
+This function (although having the same name as the applychanges for profile image function) is responsible for credential validation process such as username is not in form of an email address, or password is not long enough, there is a blank/unfilled textbox.
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture11.JPG)
+
+This function ensures that the latest user-entered information is updated and reflected properly in the application
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture12.JPG)
+
+Firebase Authentication Dashboard
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture13.JPG)
+
+Firestore’s document database
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture14.JPG)
+
+
+## V. References:
+
+[Firestore Tutorials](https://firebase.google.com/docs/firestore/quickstart)
+
+[Glide Library for Profile Image](https://github.com/bumptech/glide)
 
 
