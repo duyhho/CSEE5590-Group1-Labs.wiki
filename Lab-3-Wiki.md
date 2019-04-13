@@ -13,7 +13,7 @@
 ## Projects:
 ### [User Management Application (Angular)](#user-management-application-angular)
 
-### [User Management Appplication (Android)](#user-management-application-android)
+### [User Management Appplication (Mobile)](#user-management-application-mobile)
 
 ***
 
