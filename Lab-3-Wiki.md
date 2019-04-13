@@ -53,7 +53,8 @@ We separated this task into two separate projects, the client and the backend.
 
 For the client, we chose to use Material2, Angular's component infrastructure utilizing Google's Material Design standards. This made developing the front end significantly faster. Next, we decided on what components we would need for the client, and drew up a flowchart detailing how all of the components would interact with one another and the backend. We also decided to use Angular Router to allow for multiple pages. This, along with the form validation, was probably the hardest part of the project. This is because, with routing, you have to create a service to allow components to share data between one another.  
 
-For the backend, 
+For the backend, we created an [Express](https://expressjs.com) app running on [NodeJS](https://nodejs.org) with [Mongoose](https://mongoosejs.com) used to interface with [MongoDB](https://www.mongodb.com). The backend uses [JSON Web Tokens (JWT)](https://jwt.io) to manage user sessions, and [Passport](http://www.passportjs.org) with the [passport-local](https://github.com/jaredhanson/passport-local) strategy for user authentication.
+
 ## IV. Screenshots
 
 
