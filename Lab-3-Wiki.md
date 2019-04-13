@@ -56,7 +56,59 @@ For the client, we chose to use Material2, Angular's component infrastructure ut
 For the backend, we created an [Express](https://expressjs.com) app running on [NodeJS](https://nodejs.org) with [Mongoose](https://mongoosejs.com) used to interface with [MongoDB](https://www.mongodb.com). The backend uses [JSON Web Tokens (JWT)](https://jwt.io) to manage user sessions, and [Passport](http://www.passportjs.org) with the [passport-local](https://github.com/jaredhanson/passport-local) strategy for user authentication.
 
 ## IV. Screenshots
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-with-nav.png)  
+Login screen, showing navigation for users before they login.  
 
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-validation.png)  
+Login validation  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-html.png)  
+HTML for the Login component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-ts.png)  
+TypeScript for the Login component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/logged-in-navbar.png)  
+The navigation bar for logged in users  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/signup-validation.png)  
+The register component with validation. Displayed when the users click the register button on the login screen 
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/register-html.png)  
+HTML for the register component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/register-ts.png)  
+TypeScript for the register component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/profile-component.png)  
+The user profile component after login  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-component.png)  
+The edit profile component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-2.png)  
+Edited user profile  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/profile-changed.png)  
+Updated profile component  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/routing.png)  
+Routing  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-model.png)  
+User model  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-service.png)  
+User service
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-service-2.png)  
+User service continued  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/api-service.png)  
+API service  
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/auth-service.png)  
+Authentication service
 
 ## V. References
 
