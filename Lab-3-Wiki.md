@@ -84,7 +84,7 @@ _TypeScript for the register component_
 _The user profile component after login_  
 ***
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-component.png)  
-_The edit profile component_  
+_The edit profile component, populated with user's current account information_  
 ***
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-2.png)  
 _Edited user profile_  
