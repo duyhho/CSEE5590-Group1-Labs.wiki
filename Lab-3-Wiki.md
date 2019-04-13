@@ -22,28 +22,51 @@
 ----------------------------------------------------------------------------------------
 
 ## Languages/Frameworks
-* HTML, CSS, JavaScript
-* Node, NPM
-* Angular2 (TypeScript)
+* HTML, CSS, SCSS, JavaScript
+* MongoDB, Express.js, Angular2 (TypeScript), Node.js (MEAN Stack)
+* Material2
 
 ----------------------------------------------------------------------------------------
-# User Management Application (Angular)
-## I. Introduction:
-## II. Objective:
-## III. Approach:
+# User Management Application (MEAN Stack)
+## I. Introduction
+The entry point to our web app is a login screen. This screen contains a simple form, containing fields for the user's username and password. Once the form is filled out with the user's account details, they can then hit the 'Login' button which will submit the form to the backend, where it is then authenticated. If the authentication is successful, the user will then be taken to their account page. If the authentication fails, the user will not be able to login. If the user hasn't registered an account yet, they can click the 'Register' button, where they will be taken to the user registration page.  
+
+The user registration page contains another form, with fields for their username, email, first name, last name, password, an image URL for their profile picture, and a description of the user. All of the fields are subject to some form of validation. For example, the email field will check to make sure the specified email is a valid email address, and the username and password fields will ensure that the user's username and password are at least 5 characters in length. All of the fields are required. The last step in the validation process is to check to make sure that the specified email is not already registered to another user in the database. Invalid fields will display an error message below the field in question. Once all the fields are valid, the user may proceed to register their account. Once registered, their account details are hashed and stored in the database, and the user is sent to their account page.  
+
+On the account page, users can see their account information and edit it if they wish by clicking the edit button. The edit button will take the user to an edit screen. The edit screen contains a pre-populated form with their account details. Here, users can change their account information and update the database, or cancel.  
+
+Both the account and edit pages are exclusive to logged in users. All user information is stored securely in our MongoDB database. The backend portion of this project was implemented as a separate project, and handles all requests from the client.  
+
+The final component in our app is the navigation bar. The navigation bar allows users to navigate to different pages and behaves differently depending on whether or not the user is currently logged in. For example, if the user is logged in, it will contain a 'Logout' button and a link to the user's profile page - neither of which will not render if the user is not logged in.
+
+## II. Objective
+We were tasked with developing a User Management Application with the following characteristics:
+* Allow users to register
+* Allow users to save their data
+* Allow returning users to login and logout
+* Keep a logged in user's session alive between page visits
+* Create exclusive pages for logged in users
+* A UI that responds differently depending on whether or not the user is logged in
+* Use the MEAN stack 
+## III. Approach
+We separated this task into two separate projects, the client and the backend.  
+
+For the client, we chose to use Material2, Angular's component infrastructure utilizing Google's Material Design standards. This made developing the front end significantly faster. Next, we decided on what components we would need for the client, and drew up a flowchart detailing how all of the components would interact with one another and the backend. We also decided to use Angular Router to allow for multiple pages. This, along with the form validation, was probably the hardest part of the project. This is because, with routing, you have to create a service to allow components to share data between one another.  
+
+For the backend, 
 ## IV. Screenshots
 
 
-## V. References:
+## V. References
 
 ----------------------------------------------------------------------------------------
 # User Management Application (Mobile)
-## I. Introduction:
+## I. Introduction
 
 This is also a mobile user management application that replicates a university student account login application where students can sign up and sign in with their personal information. Moreover, they also have a choice of logging in with their current Google Login username. 
 
 Afterwards, users are capable of editing their personal information (such as name, age, university, major, phone number) that they first signed up with, or the information that is missing from the Google Profile.
-## II. Objective:
+## II. Objective
 
 The purpose of this application is to build a basic user authentication system on Android. All authentication should be accurate and straightforward and there should be a mechanism for checking whether the credentials such as the username/email address/Google account are valid or not (validation process). 
 
@@ -54,7 +77,7 @@ This application will contain two main features:
 * Sign Up/Authenticate a new account via an email address.
 * Sign Up/Authenticate an existing Google username.
 
-## III. Approach:
+## III. Approach
 Both authentication mechanisms are implemented with Google Firebase authentication feature (Auth object) but with different options. The first feature needs activating the email/password feature of Firebase authentication while the latter needs the Google Social Login feature instead.
 
 The email/password feature contains the signup and signin methods that will help authenticate and register users conveniently.
@@ -65,7 +88,7 @@ Records are stored in a document under the user account’s ID, which is uniquel
 
 For example, when user bobsmith@yahoo.com signs up successfully, his account will be given an ID “_f12saZsow0_”, which will then be used as an entry to the database document. Each document will contain JSON-formatted list of objects such as name, age, university, major, and phone number. This mechanism of storing information under user’s ID instead of user’s username will make sure records are indeed unique and generally avoid  any faulty behaviors from the false-positive authentication situations.
  
-## VI. Screenshots:
+## VI. Screenshots
 
 Separate Activity for Google Login (a separate pop-up screen with the default google login screen will ask user to sign in with the current credentials)
 
