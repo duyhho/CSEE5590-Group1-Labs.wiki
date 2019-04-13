@@ -57,58 +57,76 @@ For the backend, we created an [Express](https://expressjs.com) app running on [
 
 ## IV. Screenshots
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-with-nav.png)  
-Login screen, showing navigation for users before they login.  
+_Login screen, showing navigation for users before they login._  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-validation.png)  
-Login validation  
+_Login validation_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-html.png)  
-HTML for the Login component  
+_HTML for the Login component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/login-ts.png)  
-TypeScript for the Login component  
+_TypeScript for the Login component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/logged-in-navbar.png)  
-The navigation bar for logged in users  
+_The navigation bar for logged in users_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/signup-validation.png)  
-The register component with validation. Displayed when the users click the register button on the login screen 
+_The register component with validation. Displayed when the users click the register button on the login screen_ 
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/register-html.png)  
-HTML for the register component  
+_HTML for the register component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/register-ts.png)  
-TypeScript for the register component  
+_TypeScript for the register component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/profile-component.png)  
-The user profile component after login  
+_The user profile component after login_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-component.png)  
-The edit profile component  
+_The edit profile component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/edit-profile-2.png)  
-Edited user profile  
+_Edited user profile_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/profile-changed.png)  
-Updated profile component  
+_Updated profile component_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/routing.png)  
-Routing  
+_Routing_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-model.png)  
-User model  
+_User model_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-service.png)  
-User service
+_User service_
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/user-service-2.png)  
-User service continued  
+_User service continued_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/api-service.png)  
-API service  
+_API service_  
+  
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Task1/auth-service.png)  
-Authentication service
+_Authentication service_
+  
 
 ## V. References
 
