@@ -12,7 +12,7 @@
 ---------------------------------------------------------------------------------------
 ## Projects:
 ### [Location Expert (Mobile)](#location-expert-mobile)
-
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/welcome.png)
 ***
 
 ## Demo Video:
@@ -179,6 +179,22 @@ Firebase Authentication Dashboard
 Firestore’s document database
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture14.JPG)
+
+Register
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/register.png)
+
+Logged in
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/profile.png)
+
+Account Details
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/account_details.png)
+
+Location
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/location.png)
 
 Photo gallery
 
