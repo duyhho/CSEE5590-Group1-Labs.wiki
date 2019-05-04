@@ -180,6 +180,14 @@ Firestore’s document database
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab3/Documentation/Capture14.JPG)
 
+Photo gallery
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/Gallery.png)
+
+Camera
+
+![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/Camera.png)
+
 
 ## V. References:
 
