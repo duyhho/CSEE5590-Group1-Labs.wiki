@@ -46,6 +46,8 @@ For example, when user bobsmith@yahoo.com signs up successfully, his account wil
 
 Location records are stored with a separate collection WITHIN the user record (please refer to the screenshots section below to help clarify the database structure). The collection will contain a history of all the countries visited by user, along with their facts, user’s checked-in location and time, and photographs of the locations (if any).
  
+The user can also upload images to a photo gallery. The images are loaded to firebase storage, with a reference to the image url saved to the database. Images are downloaded an displayed using a GridLayout.
+
 ## VI. Screenshots
 
 Separate Activity for Google Login (a separate pop-up screen with the default google login screen will ask user to sign in with the current credentials)
