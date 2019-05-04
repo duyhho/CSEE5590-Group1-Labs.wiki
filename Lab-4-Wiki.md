@@ -189,6 +189,109 @@ Camera
 ![](https://github.com/benamreview/CSEE5590-Group1-Labs/blob/master/Lab4/Documentation/Camera.png)
 
 
+
+Images are loaded from the `images` collection:
+
+
+```java
+mFirebaseFirestore.collection("images").get().addOnCompleteListener(new OnCompleteListener<QuerySnapshot>() {
+    @Override
+    public void onComplete(@NonNull Task<QuerySnapshot> task) {
+        if (task.isSuccessful()) {
+            for (QueryDocumentSnapshot document : task.getResult()) {
+                Log.d("PHOTO", document.getString("url"));
+                downloadImage(document.getString("url"));
+            }
+        }
+    }
+});
+```
+
+Helper method to load images:
+
+```java
+private void downloadImage(final String url) {
+    StorageReference reference = mFirebaseStorage.getReferenceFromUrl(url);
+    final long ONE_MEGABYTE = 1024 * 1024;
+    reference.getBytes(ONE_MEGABYTE).addOnSuccessListener(new OnSuccessListener<byte[]>() {
+        @Override
+        public void onSuccess(byte[] data) {
+            ImageView imageView = new ImageView(PhotosActivity.this);
+            Bitmap bitmap = BitmapFactory.decodeByteArray(data, 0, data.length);
+            imageView.setImageBitmap(bitmap);
+            mGridLayout.addView(imageView);
+            // Data for "images/island.jpg" is returns, use this as needed
+        }
+    });
+}
+```
+
+Upload the image, save the url, and update the gallery:
+
+```java
+@Override
+public void onActivityResult(int requestCode, int resultCode, Intent data) {
+    if (requestCode == REQUEST_IMAGE_CAPTURE && resultCode == RESULT_OK) {
+        final ProgressDialog progressDialog = new ProgressDialog(this);
+        progressDialog.setTitle("Uploading...");
+        progressDialog.show();
+        Bitmap bitmap = (Bitmap) data.getExtras().get("data");
+        ByteArrayOutputStream baos = new ByteArrayOutputStream();
+        bitmap.compress(Bitmap.CompressFormat.JPEG, 100, baos);
+        byte[] bitmapData = baos.toByteArray();
+
+        final String uuid = UUID.randomUUID().toString();
+        final StorageReference ref = mStorageReference.child("images/" + uuid);
+        ref.putBytes(bitmapData).addOnSuccessListener(new OnSuccessListener<UploadTask.TaskSnapshot>() {
+            @Override
+            public void onSuccess(UploadTask.TaskSnapshot taskSnapshot) {
+                progressDialog.dismiss();
+                Toast.makeText(PhotosActivity.this, "Uploaded", Toast.LENGTH_SHORT).show();
+            }
+        }).addOnFailureListener(new OnFailureListener() {
+            @Override
+            public void onFailure(@NonNull Exception e) {
+                progressDialog.dismiss();
+                Toast.makeText(PhotosActivity.this, "Failed " + e.getMessage(), Toast.LENGTH_SHORT).show();
+            }
+        }).addOnProgressListener(new OnProgressListener<UploadTask.TaskSnapshot>() {
+            @Override
+            public void onProgress(UploadTask.TaskSnapshot taskSnapshot) {
+                double progress = (100.0 * taskSnapshot.getBytesTransferred() / taskSnapshot
+                        .getTotalByteCount());
+                progressDialog.setMessage("Uploaded " + (int) progress + "%");
+            }
+        }).continueWithTask(new Continuation<UploadTask.TaskSnapshot, Task<Uri>>() {
+            @Override
+            public Task<Uri> then(@NonNull Task<UploadTask.TaskSnapshot> task) throws Exception {
+                if (!task.isSuccessful()) {
+                    throw task.getException();
+                }
+
+                // Continue with the task to get the download URL
+                return ref.getDownloadUrl();
+            }
+        }).addOnCompleteListener(new OnCompleteListener<Uri>() {
+            @Override
+            public void onComplete(@NonNull Task<Uri> task) {
+                if (task.isSuccessful()) {
+                    Uri downloadUri = task.getResult();
+                    Map<String, String> doc = new HashMap<>();
+                    String url = downloadUri.toString();
+                    doc.put("url", url);
+                    mFirebaseFirestore.collection("images").add(doc);
+                    downloadImage(url);
+                } else {
+                    // Handle failures
+                    // ...
+                }
+            }
+        });
+    }
+}
+```
+
+
 ## V. References:
 
 [Firestore Tutorials](https://firebase.google.com/docs/firestore/quickstart)
